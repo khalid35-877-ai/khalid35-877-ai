@@ -1,8 +1,4 @@
-# 🚨 NOTICE
-
-# **Main GitHub Account:** **https://github.com/RoushanKhalid**
-
-# **Recently Suspended**
+# 🚨 **Main GitHub Account:** **https://github.com/RoushanKhalid** **Recently Suspended**
 
 ### This is my temporary GitHub profile while the suspension issue is being resolved.
 
