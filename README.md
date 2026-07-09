@@ -1,3 +1,13 @@
+# 🚨 NOTICE
+
+# **Main GitHub Account:** **https://github.com/RoushanKhalid**
+
+# **Recently Suspended**
+
+### This is my temporary GitHub profile while the suspension issue is being resolved.
+
+---
+
 <h1 align="center">Sk. Roushan Khalid</h1>
 
 <p align="center">
@@ -29,22 +39,22 @@ Focused on turning ideas and models into **working systems**, while continuously
 
 ## Work
 
-- Building **LLM-based applications and workflows**  
-- Applying machine learning to **practical problems**  
-- Developing **backend systems that support AI applications**  
-- Exploring how systems move from **prototype → real usage**  
+- Building **LLM-based applications and workflows**
+- Applying machine learning to **practical problems**
+- Developing **backend systems that support AI applications**
+- Exploring how systems move from **prototype → real usage**
 
 ---
 
 ## Experience
 
-**AI Engineer**  
-Kamal-Paterson Ltd, Dhaka  
+### AI Engineer
+**Kamal-Paterson Ltd, Dhaka**  
 *Dec 2025 – Present*
 
-- Working on AI-driven solutions in real-world scenarios  
-- Contributing to building and improving ML/LLM-based systems  
-- Learning and applying concepts around **deployment and system behavior**  
+- Working on AI-driven solutions in real-world scenarios
+- Contributing to building and improving ML/LLM-based systems
+- Learning and applying concepts around **deployment and system behavior**
 
 ---
 
@@ -52,24 +62,24 @@ Kamal-Paterson Ltd, Dhaka
 
 > Focused on building and experimenting with real AI applications
 
-- Applications using **LLMs for structured outputs and workflows**  
-- Systems that connect **user input → intelligent responses → usable results**  
-- Ongoing work around improving **reliability and usability of AI outputs**  
+- Applications using **LLMs for structured outputs and workflows**
+- Systems that connect **user input → intelligent responses → usable results**
+- Ongoing work around improving **reliability and usability of AI outputs**
 
 ---
 
 ## Approach
 
-- Build first, improve continuously  
-- Focus on **usable systems over experiments**  
-- Learn by working on **real problems**  
+- Build first, improve continuously
+- Focus on **usable systems over experiments**
+- Learn by working on **real problems**
 
 ---
 
 ## Contact
 
-- Email: **skroushankhalid.17@gmail.com**  
-- LinkedIn: https://linkedin.com/in/sk-roushan-khalid  
+- **Email:** skroushankhalid.17@gmail.com
+- **LinkedIn:** https://linkedin.com/in/sk-roushan-khalid
 
 ---
 
